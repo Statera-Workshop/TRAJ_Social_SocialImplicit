@@ -1,0 +1,37 @@
+{
+  "model": "tr_socialimplicit_s778",
+  "group": "TRAJ",
+  "stage": "S-train",
+  "metric": "ADE_skill",
+  "value": 0.1171239979681461,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 1e-06
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-29 22:47:49",
+  "extra": {
+    "windows_train": 842,
+    "windows_test": 331,
+    "agents_test": 933,
+    "data": "KITTI tracking label_02 + oxts",
+    "seed": 778,
+    "ade_constant_velocity": 0.6353983283042908,
+    "ade_standing": 7.857168197631836,
+    "fde_constant_velocity": 1.4456393718719482,
+    "params": 43744,
+    "light_reimplementation": true,
+    "ade": 0.5609779357910156,
+    "fde": 1.2721139192581177,
+    "train_min": 0.5,
+    "peak_vram_gb": 0.13,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.7030043975512187,
+  "last10_loss": 0.5854081662495931,
+  "steps": 6000,
+  "gpu_h": 0.009,
+  "end": "2026-12-29 22:48:20"
+}

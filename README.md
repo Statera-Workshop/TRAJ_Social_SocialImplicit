@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| Social-Implicit | `prediction.trajectory_forecast` | supervised | from_scratch, S budget | fail(not_converging) | 0.130 | 0 / 1 |
+| Social-Implicit | `prediction.trajectory_forecast` | supervised | from_scratch, S budget | fail(not_converging) | 0.130 | 0 / 5 |
 
 ## Method
 
@@ -29,6 +29,12 @@ Value: skill = 1 - ADE / ADE of constant velocity (one prediction per agent; hig
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `tr_socialimplicit` | 0.130 | 0.000 | 0.000 | 0.718 -> 0.580 | fail(not_converging) |
+| 778 | `tr_socialimplicit_s778` | 0.117 | 0.000 | 0.000 | 0.703 -> 0.585 | fail(not_converging) |
+| 779 | `tr_socialimplicit_s779` | 0.142 | 0.000 | 0.000 | 0.720 -> 0.581 | fail(not_converging) |
+| 780 | `tr_socialimplicit_s780` | 0.122 | 0.000 | 0.000 | 0.711 -> 0.585 | fail(not_converging) |
+| 781 | `tr_socialimplicit_s781` | 0.090 | 0.000 | 0.000 | 0.700 -> 0.599 | fail(not_converging) |
+
+All 5 finished seeds: mean 0.120, range 0.090 - 0.142 (failed runs included).
 
 ![training loss](curve.png)
 
@@ -55,6 +61,10 @@ Value: skill = 1 - ADE / ADE of constant velocity (one prediction per agent; hig
 **This method did not pass the S rule here (seed 777).** The failed runs are published as they are:
 
 - seed 777 (`tr_socialimplicit`): fail(not_converging) - last10/first10=0.808 > 0.8
+- seed 778 (`tr_socialimplicit_s778`): fail(not_converging) - last10/first10=0.833 > 0.8
+- seed 779 (`tr_socialimplicit_s779`): fail(not_converging) - last10/first10=0.806 > 0.8
+- seed 780 (`tr_socialimplicit_s780`): fail(not_converging) - last10/first10=0.823 > 0.8
+- seed 781 (`tr_socialimplicit_s781`): fail(not_converging) - last10/first10=0.856 > 0.8
 
 If you can make it pass on the same data and budget, please open an Issue or a Pull Request with your change and the resulting `results/<run>/` files.
 
