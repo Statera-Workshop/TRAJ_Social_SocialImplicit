@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "tr_socialimplicit_model.pth",
+      "run": "tr_socialimplicit",
+      "sha256": "e3ad15e01daf6cd35ee699a2e19c39396ea8075de334a3a96b646bedbd761d55",
+      "mb": 0.2
+    }
+  ]
+}
